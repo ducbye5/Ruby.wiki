@@ -1,0 +1,16 @@
+- cài đặt : https://rubyinstaller.org/downloads/
+- cài đặt gem: gem install rails -v 6.0.2.2
+- uninstall rails: gem uninstall railties
+- new project : rails new Ruby_Rails --api
+- config and run lại gem : bundle update
+- migration: (https://viblo.asia/p/tong-hop-ve-rails-generate-migration-bJzKm1JBK9N)
+- generate migration: rails generate migration class_name(https://stackify.com/rails-migration-a-complete-guide/)
+- generate model + migration : rails generate model Product(https://viblo.asia/p/active-record-migrations-maGK76PM5j2#_22-model-generators-3)
+- run migrate: rails db:migrate RAILS_ENV=development
+- run seeder: rails db:seed
+- run generate swagger: rails rswag
+- swagger(https://medium.com/@clarkjohnson_85334/adding-swagger-docs-to-a-rails-6-api-using-rswag-a3e8bc577986)
+- ruby class(https://api.rubyonrails.org/classes/Array.html)
+- rails setting(https://guides.rubyonrails.org/v6.0/configuring.html#configuring-i18n)
+- search library(https://rubygems.org/search?query=)
+- faraday call api(https://lostisland.github.io/faraday/usage/)
